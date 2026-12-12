@@ -1,0 +1,21 @@
+{
+  "id": "id_76_tampered_birth_date",
+  "scenario": "tampered_birth_date",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Cəfərova",
+    "given_name": "Aytən",
+    "father_name": "Faiq",
+    "birth_date": "2004-08-20",
+    "sex": "F",
+    "document_number": "AA0049055",
+    "fin": "G1GD09L",
+    "issue_date": "2020-10-25",
+    "expiry_date": "2030-10-23",
+    "mrz": [
+      "IDAZEAA00490551G1GD09L<<<<<<<<",
+      "0708203F3010231AZE<<<<<<<<<<<6",
+      "CAFAROVA<<AYTAN<<<<<<<<<<<<<<<"
+    ]
+  }
+}

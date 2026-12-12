@@ -1,0 +1,21 @@
+{
+  "id": "id_12_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Hüseynova",
+    "given_name": "Ləman",
+    "father_name": "Zahir",
+    "birth_date": "1990-10-24",
+    "sex": "F",
+    "document_number": "AA8431239",
+    "fin": "E1ZEEBX",
+    "issue_date": "2022-09-11",
+    "expiry_date": "2032-09-08",
+    "mrz": [
+      "IDAZEAA84312398E1ZEEBX<<<<<<<<",
+      "9010244F3209088AZE<<<<<<<<<<<8",
+      "HUSEYNOVA<<LAMAN<<<<<<<<<<<<<<"
+    ]
+  }
+}

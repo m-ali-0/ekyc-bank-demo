@@ -1,0 +1,21 @@
+{
+  "id": "id_51_expiring_soon",
+  "scenario": "expiring_soon",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "İsmayılov",
+    "given_name": "Murad",
+    "father_name": "Mayis",
+    "birth_date": "1973-09-12",
+    "sex": "M",
+    "document_number": "AA0675957",
+    "fin": "U3NWRK6",
+    "issue_date": "2017-01-06",
+    "expiry_date": "2027-01-04",
+    "mrz": [
+      "IDAZEAA06759573U3NWRK6<<<<<<<<",
+      "7309126M2701046AZE<<<<<<<<<<<3",
+      "ISMAYILOV<<MURAD<<<<<<<<<<<<<<"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "id_11_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "İsmayılov",
+    "given_name": "Elvin",
+    "father_name": "Famil",
+    "birth_date": "1991-08-25",
+    "sex": "M",
+    "document_number": "AA8960740",
+    "fin": "FDS25QN",
+    "issue_date": "2025-02-04",
+    "expiry_date": "2035-02-02",
+    "mrz": [
+      "IDAZEAA89607400FDS25QN<<<<<<<<",
+      "9108253M3502022AZE<<<<<<<<<<<2",
+      "ISMAYILOV<<ELVIN<<<<<<<<<<<<<<"
+    ]
+  }
+}

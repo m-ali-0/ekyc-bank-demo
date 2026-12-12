@@ -1,0 +1,21 @@
+{
+  "id": "id_20_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Hüseynova",
+    "given_name": "Şəhla",
+    "father_name": "Zamin",
+    "birth_date": "1981-04-20",
+    "sex": "F",
+    "document_number": "AA4358104",
+    "fin": "JLXP3WC",
+    "issue_date": "2021-10-17",
+    "expiry_date": "2031-10-15",
+    "mrz": [
+      "IDAZEAA43581049JLXP3WC<<<<<<<<",
+      "8104203F3110153AZE<<<<<<<<<<<5",
+      "HUSEYNOVA<<SAHLA<<<<<<<<<<<<<<"
+    ]
+  }
+}

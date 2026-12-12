@@ -1,0 +1,21 @@
+{
+  "id": "id_08_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "İsmayılova",
+    "given_name": "Nigar",
+    "father_name": "Araz",
+    "birth_date": "1974-04-06",
+    "sex": "F",
+    "document_number": "AA1367833",
+    "fin": "FBUKZ1X",
+    "issue_date": "2019-09-27",
+    "expiry_date": "2029-09-24",
+    "mrz": [
+      "IDAZEAA13678335FBUKZ1X<<<<<<<<",
+      "7404065F2909244AZE<<<<<<<<<<<5",
+      "ISMAYILOVA<<NIGAR<<<<<<<<<<<<<"
+    ]
+  }
+}

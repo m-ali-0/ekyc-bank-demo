@@ -1,0 +1,13 @@
+{
+  "merchant": null,
+  "date": null,
+  "address": null,
+  "total": "17,000",
+  "items": [
+    {
+      "name": "CINNAMON SUGAR",
+      "qty": "1 x",
+      "price": "17,000"
+    }
+  ]
+}

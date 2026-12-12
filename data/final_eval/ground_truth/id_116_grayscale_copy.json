@@ -1,0 +1,21 @@
+{
+  "id": "id_116_grayscale_copy",
+  "scenario": "grayscale_copy",
+  "expected_decision": "REVIEW",
+  "fields": {
+    "surname": "Cəfərova",
+    "given_name": "Nərmin",
+    "father_name": "Rəşad",
+    "birth_date": "1985-03-07",
+    "sex": "F",
+    "document_number": "AA4943475",
+    "fin": "T4XR4TN",
+    "issue_date": "2019-02-16",
+    "expiry_date": "2029-02-13",
+    "mrz": [
+      "IDAZEAA49434756T4XR4TN<<<<<<<<",
+      "8503079F2902131AZE<<<<<<<<<<<5",
+      "CAFAROVA<<NARMIN<<<<<<<<<<<<<<"
+    ]
+  }
+}

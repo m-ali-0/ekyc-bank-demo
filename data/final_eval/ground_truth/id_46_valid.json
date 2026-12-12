@@ -1,0 +1,21 @@
+{
+  "id": "id_46_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Hüseynova",
+    "given_name": "Aysel",
+    "father_name": "Zahir",
+    "birth_date": "1993-05-24",
+    "sex": "F",
+    "document_number": "AA0673444",
+    "fin": "LDVJAE8",
+    "issue_date": "2025-03-11",
+    "expiry_date": "2035-03-09",
+    "mrz": [
+      "IDAZEAA06734440LDVJAE8<<<<<<<<",
+      "9305247F3503096AZE<<<<<<<<<<<2",
+      "HUSEYNOVA<<AYSEL<<<<<<<<<<<<<<"
+    ]
+  }
+}

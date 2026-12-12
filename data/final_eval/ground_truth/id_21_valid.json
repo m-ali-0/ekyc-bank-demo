@@ -1,0 +1,21 @@
+{
+  "id": "id_21_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Məmmədova",
+    "given_name": "Günay",
+    "father_name": "Nadir",
+    "birth_date": "1989-04-02",
+    "sex": "F",
+    "document_number": "AA8294541",
+    "fin": "KTX9MEG",
+    "issue_date": "2020-10-13",
+    "expiry_date": "2030-10-11",
+    "mrz": [
+      "IDAZEAA82945411KTX9MEG<<<<<<<<",
+      "8904023F3010116AZE<<<<<<<<<<<3",
+      "MAMMADOVA<<GUNAY<<<<<<<<<<<<<<"
+    ]
+  }
+}

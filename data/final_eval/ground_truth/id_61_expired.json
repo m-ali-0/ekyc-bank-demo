@@ -1,0 +1,21 @@
+{
+  "id": "id_61_expired",
+  "scenario": "expired",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Quliyeva",
+    "given_name": "Aytən",
+    "father_name": "Faiq",
+    "birth_date": "1963-04-17",
+    "sex": "F",
+    "document_number": "AA7329766",
+    "fin": "HZQX6J3",
+    "issue_date": "2016-07-31",
+    "expiry_date": "2026-07-29",
+    "mrz": [
+      "IDAZEAA73297666HZQX6J3<<<<<<<<",
+      "6304179F2607296AZE<<<<<<<<<<<1",
+      "QULIYEVA<<AYTAN<<<<<<<<<<<<<<<"
+    ]
+  }
+}

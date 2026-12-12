@@ -1,0 +1,21 @@
+{
+  "id": "id_75_tampered_birth_date",
+  "scenario": "tampered_birth_date",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Novruzova",
+    "given_name": "Şəhla",
+    "father_name": "Zahir",
+    "birth_date": "1981-03-21",
+    "sex": "F",
+    "document_number": "AA8824108",
+    "fin": "RFX4ELF",
+    "issue_date": "2021-09-06",
+    "expiry_date": "2031-09-04",
+    "mrz": [
+      "IDAZEAA88241089RFX4ELF<<<<<<<<",
+      "8603201F3109041AZE<<<<<<<<<<<3",
+      "NOVRUZOVA<<SAHLA<<<<<<<<<<<<<<"
+    ]
+  }
+}

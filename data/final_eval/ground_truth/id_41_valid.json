@@ -1,0 +1,21 @@
+{
+  "id": "id_41_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Novruzova",
+    "given_name": "Səbinə",
+    "father_name": "Mayis",
+    "birth_date": "1961-10-18",
+    "sex": "F",
+    "document_number": "AA3542951",
+    "fin": "KQKX38Q",
+    "issue_date": "2020-03-05",
+    "expiry_date": "2030-03-03",
+    "mrz": [
+      "IDAZEAA35429511KQKX38Q<<<<<<<<",
+      "6110187F3003035AZE<<<<<<<<<<<4",
+      "NOVRUZOVA<<SABINA<<<<<<<<<<<<<"
+    ]
+  }
+}

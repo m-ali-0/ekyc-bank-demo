@@ -1,0 +1,21 @@
+{
+  "id": "id_28_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Cəfərova",
+    "given_name": "Səbinə",
+    "father_name": "Rəşad",
+    "birth_date": "1993-11-28",
+    "sex": "F",
+    "document_number": "AA5333331",
+    "fin": "GQF4M31",
+    "issue_date": "2023-12-04",
+    "expiry_date": "2033-12-01",
+    "mrz": [
+      "IDAZEAA53333319GQF4M31<<<<<<<<",
+      "9311284F3312016AZE<<<<<<<<<<<7",
+      "CAFAROVA<<SABINA<<<<<<<<<<<<<<"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "id_58_expired",
+  "scenario": "expired",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Hüseynov",
+    "given_name": "Nicat",
+    "father_name": "Zamin",
+    "birth_date": "2004-11-14",
+    "sex": "M",
+    "document_number": "AA3244653",
+    "fin": "34FD9MY",
+    "issue_date": "2015-08-23",
+    "expiry_date": "2025-08-20",
+    "mrz": [
+      "IDAZEAA3244653334FD9MY<<<<<<<<",
+      "0411147M2508201AZE<<<<<<<<<<<0",
+      "HUSEYNOV<<NICAT<<<<<<<<<<<<<<<"
+    ]
+  }
+}

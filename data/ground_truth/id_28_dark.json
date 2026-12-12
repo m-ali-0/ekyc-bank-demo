@@ -1,0 +1,21 @@
+{
+  "id": "id_28_dark",
+  "scenario": "dark",
+  "expected_decision": "REVIEW",
+  "fields": {
+    "surname": "Məmmədova",
+    "given_name": "Fidan",
+    "father_name": "Nadir",
+    "birth_date": "1974-05-02",
+    "sex": "F",
+    "document_number": "AA0338745",
+    "fin": "R3D2BQ6",
+    "issue_date": "2019-06-09",
+    "expiry_date": "2029-06-06",
+    "mrz": [
+      "IDAZEAA03387454R3D2BQ6<<<<<<<<",
+      "7405028F2906069AZE<<<<<<<<<<<0",
+      "MAMMADOVA<<FIDAN<<<<<<<<<<<<<<"
+    ]
+  }
+}

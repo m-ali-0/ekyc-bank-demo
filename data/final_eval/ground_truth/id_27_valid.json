@@ -1,0 +1,21 @@
+{
+  "id": "id_27_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Səfərov",
+    "given_name": "Rəşad",
+    "father_name": "Nadir",
+    "birth_date": "1979-05-14",
+    "sex": "M",
+    "document_number": "AA9199840",
+    "fin": "8UGE3Z5",
+    "issue_date": "2018-10-21",
+    "expiry_date": "2028-10-18",
+    "mrz": [
+      "IDAZEAA919984008UGE3Z5<<<<<<<<",
+      "7905148M2810180AZE<<<<<<<<<<<1",
+      "SAFAROV<<RASAD<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

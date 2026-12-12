@@ -1,0 +1,21 @@
+{
+  "id": "id_49_expiring_soon",
+  "scenario": "expiring_soon",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Quliyeva",
+    "given_name": "Ləman",
+    "father_name": "Zamin",
+    "birth_date": "1997-04-14",
+    "sex": "F",
+    "document_number": "AA4483277",
+    "fin": "0TFT042",
+    "issue_date": "2016-12-28",
+    "expiry_date": "2026-12-26",
+    "mrz": [
+      "IDAZEAA448327710TFT042<<<<<<<<",
+      "9704149F2612269AZE<<<<<<<<<<<5",
+      "QULIYEVA<<LAMAN<<<<<<<<<<<<<<<"
+    ]
+  }
+}

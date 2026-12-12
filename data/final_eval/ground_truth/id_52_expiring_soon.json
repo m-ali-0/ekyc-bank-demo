@@ -1,0 +1,21 @@
+{
+  "id": "id_52_expiring_soon",
+  "scenario": "expiring_soon",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "İsmayılova",
+    "given_name": "Lalə",
+    "father_name": "Rəşad",
+    "birth_date": "1964-06-17",
+    "sex": "F",
+    "document_number": "AA8859011",
+    "fin": "PH4UYZ3",
+    "issue_date": "2016-12-19",
+    "expiry_date": "2026-12-17",
+    "mrz": [
+      "IDAZEAA88590112PH4UYZ3<<<<<<<<",
+      "6406176F2612177AZE<<<<<<<<<<<6",
+      "ISMAYILOVA<<LALA<<<<<<<<<<<<<<"
+    ]
+  }
+}

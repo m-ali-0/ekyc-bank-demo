@@ -1,0 +1,21 @@
+{
+  "id": "id_114_grayscale_copy",
+  "scenario": "grayscale_copy",
+  "expected_decision": "REVIEW",
+  "fields": {
+    "surname": "Hüseynov",
+    "given_name": "Murad",
+    "father_name": "Mayis",
+    "birth_date": "1976-09-25",
+    "sex": "M",
+    "document_number": "AA9047404",
+    "fin": "0M8KY1Y",
+    "issue_date": "2025-01-07",
+    "expiry_date": "2035-01-05",
+    "mrz": [
+      "IDAZEAA904740400M8KY1Y<<<<<<<<",
+      "7609251M3501058AZE<<<<<<<<<<<7",
+      "HUSEYNOV<<MURAD<<<<<<<<<<<<<<<"
+    ]
+  }
+}

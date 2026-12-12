@@ -1,0 +1,13 @@
+{
+  "merchant": null,
+  "date": null,
+  "address": null,
+  "total": "230,000",
+  "items": [
+    {
+      "name": "BANABERRY FRESH CREAM CAK",
+      "qty": "1",
+      "price": "230,000"
+    }
+  ]
+}

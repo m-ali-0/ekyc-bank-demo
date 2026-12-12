@@ -1,0 +1,18 @@
+{
+  "merchant": null,
+  "date": null,
+  "address": null,
+  "total": "120,000",
+  "items": [
+    {
+      "name": "BLUS WANITA",
+      "qty": "1",
+      "price": null
+    },
+    {
+      "name": "SHOPPING BAG",
+      "qty": "1",
+      "price": null
+    }
+  ]
+}

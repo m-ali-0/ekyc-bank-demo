@@ -1,0 +1,21 @@
+{
+  "id": "id_06_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Əliyev",
+    "given_name": "Tural",
+    "father_name": "Araz",
+    "birth_date": "1985-03-10",
+    "sex": "M",
+    "document_number": "AA3808471",
+    "fin": "T4GA02Z",
+    "issue_date": "2019-12-06",
+    "expiry_date": "2029-12-03",
+    "mrz": [
+      "IDAZEAA38084717T4GA02Z<<<<<<<<",
+      "8503105M2912039AZE<<<<<<<<<<<0",
+      "ALIYEV<<TURAL<<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

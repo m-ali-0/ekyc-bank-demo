@@ -1,0 +1,21 @@
+{
+  "id": "id_15_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "İsmayılov",
+    "given_name": "Orxan",
+    "father_name": "Araz",
+    "birth_date": "1984-08-11",
+    "sex": "M",
+    "document_number": "AA5454990",
+    "fin": "LYRTGLM",
+    "issue_date": "2020-02-29",
+    "expiry_date": "2030-02-26",
+    "mrz": [
+      "IDAZEAA54549902LYRTGLM<<<<<<<<",
+      "8408118M3002267AZE<<<<<<<<<<<6",
+      "ISMAYILOV<<ORXAN<<<<<<<<<<<<<<"
+    ]
+  }
+}

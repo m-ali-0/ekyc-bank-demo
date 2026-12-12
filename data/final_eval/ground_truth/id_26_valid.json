@@ -1,0 +1,21 @@
+{
+  "id": "id_26_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Səfərova",
+    "given_name": "Nərmin",
+    "father_name": "Faiq",
+    "birth_date": "1997-03-02",
+    "sex": "F",
+    "document_number": "AA9267854",
+    "fin": "9JWD8LL",
+    "issue_date": "2024-04-05",
+    "expiry_date": "2034-04-03",
+    "mrz": [
+      "IDAZEAA926785439JWD8LL<<<<<<<<",
+      "9703027F3404034AZE<<<<<<<<<<<7",
+      "SAFAROVA<<NARMIN<<<<<<<<<<<<<<"
+    ]
+  }
+}

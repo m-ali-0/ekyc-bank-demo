@@ -1,0 +1,21 @@
+{
+  "id": "id_109_dark",
+  "scenario": "dark",
+  "expected_decision": "REVIEW",
+  "fields": {
+    "surname": "Hüseynov",
+    "given_name": "Orxan",
+    "father_name": "Araz",
+    "birth_date": "2006-06-08",
+    "sex": "M",
+    "document_number": "AA4319957",
+    "fin": "P34AU2E",
+    "issue_date": "2024-01-29",
+    "expiry_date": "2034-01-26",
+    "mrz": [
+      "IDAZEAA43199572P34AU2E<<<<<<<<",
+      "0606088M3401262AZE<<<<<<<<<<<8",
+      "HUSEYNOV<<ORXAN<<<<<<<<<<<<<<<"
+    ]
+  }
+}

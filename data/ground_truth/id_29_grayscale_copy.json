@@ -1,0 +1,21 @@
+{
+  "id": "id_29_grayscale_copy",
+  "scenario": "grayscale_copy",
+  "expected_decision": "REVIEW",
+  "fields": {
+    "surname": "Məmmədova",
+    "given_name": "Aysel",
+    "father_name": "Zahir",
+    "birth_date": "1983-06-30",
+    "sex": "F",
+    "document_number": "AA1197499",
+    "fin": "645AMV4",
+    "issue_date": "2019-02-17",
+    "expiry_date": "2029-02-14",
+    "mrz": [
+      "IDAZEAA11974996645AMV4<<<<<<<<",
+      "8306306F2902142AZE<<<<<<<<<<<0",
+      "MAMMADOVA<<AYSEL<<<<<<<<<<<<<<"
+    ]
+  }
+}

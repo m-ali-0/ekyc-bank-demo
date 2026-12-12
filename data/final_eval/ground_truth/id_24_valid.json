@@ -1,0 +1,21 @@
+{
+  "id": "id_24_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Novruzov",
+    "given_name": "Elvin",
+    "father_name": "Araz",
+    "birth_date": "1966-05-16",
+    "sex": "M",
+    "document_number": "AA1660247",
+    "fin": "ZRM0ASV",
+    "issue_date": "2019-12-14",
+    "expiry_date": "2029-12-11",
+    "mrz": [
+      "IDAZEAA16602474ZRM0ASV<<<<<<<<",
+      "6605164M2912110AZE<<<<<<<<<<<1",
+      "NOVRUZOV<<ELVIN<<<<<<<<<<<<<<<"
+    ]
+  }
+}

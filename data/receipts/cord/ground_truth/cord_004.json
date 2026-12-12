@@ -1,0 +1,23 @@
+{
+  "merchant": null,
+  "date": null,
+  "address": null,
+  "total": "174,600",
+  "items": [
+    {
+      "name": "ICE BLACKCOFFE",
+      "qty": "2",
+      "price": "82,000"
+    },
+    {
+      "name": "AVOCADO COFFEE",
+      "qty": "1",
+      "price": "61,000"
+    },
+    {
+      "name": "CHIKEN KATSU FF",
+      "qty": "1",
+      "price": "51,000"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "id_03_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Novruzov",
+    "given_name": "Əli",
+    "father_name": "Faiq",
+    "birth_date": "1963-12-11",
+    "sex": "M",
+    "document_number": "AA8747236",
+    "fin": "NUUPLUU",
+    "issue_date": "2022-09-16",
+    "expiry_date": "2032-09-13",
+    "mrz": [
+      "IDAZEAA87472365NUUPLUU<<<<<<<<",
+      "6312110M3209136AZE<<<<<<<<<<<5",
+      "NOVRUZOV<<ALI<<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

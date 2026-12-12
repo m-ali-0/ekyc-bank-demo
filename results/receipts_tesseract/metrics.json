@@ -1,0 +1,31 @@
+{
+  "sroie": {
+    "dataset": "ICDAR 2019 SROIE (CC BY 4.0)",
+    "receipts": 100,
+    "field_accuracy": {
+      "total": 0.59,
+      "date": 0.79,
+      "merchant": 0.64,
+      "address": 0.61
+    },
+    "decisions": {
+      "READ": 74,
+      "REVIEW": 22,
+      "UNREADABLE": 4
+    },
+    "avg_seconds": 0.99
+  },
+  "cord": {
+    "dataset": "CORD v2, NAVER Clova (CC BY 4.0)",
+    "receipts": 100,
+    "field_accuracy": {
+      "total": 0.35
+    },
+    "decisions": {
+      "READ": 0,
+      "REVIEW": 49,
+      "UNREADABLE": 51
+    },
+    "avg_seconds": 0.69
+  }
+}

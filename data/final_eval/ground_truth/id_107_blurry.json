@@ -1,0 +1,21 @@
+{
+  "id": "id_107_blurry",
+  "scenario": "blurry",
+  "expected_decision": "REVIEW",
+  "fields": {
+    "surname": "Hüseynov",
+    "given_name": "Elvin",
+    "father_name": "Famil",
+    "birth_date": "2002-10-23",
+    "sex": "M",
+    "document_number": "AA4923380",
+    "fin": "VA9EVF8",
+    "issue_date": "2022-09-16",
+    "expiry_date": "2032-09-13",
+    "mrz": [
+      "IDAZEAA49233801VA9EVF8<<<<<<<<",
+      "0210236M3209136AZE<<<<<<<<<<<4",
+      "HUSEYNOV<<ELVIN<<<<<<<<<<<<<<<"
+    ]
+  }
+}

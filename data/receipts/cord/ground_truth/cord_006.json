@@ -1,0 +1,23 @@
+{
+  "merchant": null,
+  "date": null,
+  "address": null,
+  "total": "46,000",
+  "items": [
+    {
+      "name": "EGG TART",
+      "qty": "1",
+      "price": "13,000"
+    },
+    {
+      "name": "CHOCO CUS ARD PASTRY",
+      "qty": "2",
+      "price": "24,000"
+    },
+    {
+      "name": "REDBEAN BREAD",
+      "qty": "1",
+      "price": "9,000"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "id_43_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Həsənov",
+    "given_name": "Elvin",
+    "father_name": "Zamin",
+    "birth_date": "2007-06-02",
+    "sex": "M",
+    "document_number": "AA7416255",
+    "fin": "SPBCAAX",
+    "issue_date": "2019-03-09",
+    "expiry_date": "2029-03-06",
+    "mrz": [
+      "IDAZEAA74162558SPBCAAX<<<<<<<<",
+      "0706025M2903068AZE<<<<<<<<<<<3",
+      "HASANOV<<ELVIN<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

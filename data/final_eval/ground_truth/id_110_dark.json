@@ -1,0 +1,21 @@
+{
+  "id": "id_110_dark",
+  "scenario": "dark",
+  "expected_decision": "REVIEW",
+  "fields": {
+    "surname": "Səfərov",
+    "given_name": "Əli",
+    "father_name": "Elnur",
+    "birth_date": "1965-09-10",
+    "sex": "M",
+    "document_number": "AA1352062",
+    "fin": "S0VAXUV",
+    "issue_date": "2023-12-18",
+    "expiry_date": "2033-12-15",
+    "mrz": [
+      "IDAZEAA13520629S0VAXUV<<<<<<<<",
+      "6509103M3312153AZE<<<<<<<<<<<3",
+      "SAFAROV<<ALI<<<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

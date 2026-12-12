@@ -1,0 +1,21 @@
+{
+  "id": "id_78_tampered_birth_date",
+  "scenario": "tampered_birth_date",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Səfərova",
+    "given_name": "Səbinə",
+    "father_name": "Rəşad",
+    "birth_date": "1957-04-25",
+    "sex": "F",
+    "document_number": "AA4882276",
+    "fin": "6EZ7TUY",
+    "issue_date": "2021-11-04",
+    "expiry_date": "2031-11-02",
+    "mrz": [
+      "IDAZEAA488227676EZ7TUY<<<<<<<<",
+      "6004240F3111024AZE<<<<<<<<<<<9",
+      "SAFAROVA<<SABINA<<<<<<<<<<<<<<"
+    ]
+  }
+}

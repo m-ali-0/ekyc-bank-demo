@@ -1,0 +1,21 @@
+{
+  "id": "id_94_bad_fin_format",
+  "scenario": "bad_fin_format",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "İsmayılov",
+    "given_name": "Orxan",
+    "father_name": "Famil",
+    "birth_date": "1963-04-18",
+    "sex": "M",
+    "document_number": "AA5191435",
+    "fin": "ZHWEQ-",
+    "issue_date": "2020-02-29",
+    "expiry_date": "2030-02-26",
+    "mrz": [
+      "IDAZEAA51914352ZHWEQ<<<<<<<<<<",
+      "6304180M3002267AZE<<<<<<<<<<<4",
+      "ISMAYILOV<<ORXAN<<<<<<<<<<<<<<"
+    ]
+  }
+}

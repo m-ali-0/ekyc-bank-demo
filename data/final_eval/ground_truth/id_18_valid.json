@@ -1,0 +1,21 @@
+{
+  "id": "id_18_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Məmmədova",
+    "given_name": "Nərmin",
+    "father_name": "Elnur",
+    "birth_date": "1964-09-10",
+    "sex": "F",
+    "document_number": "AA6066964",
+    "fin": "P8364NN",
+    "issue_date": "2021-04-26",
+    "expiry_date": "2031-04-24",
+    "mrz": [
+      "IDAZEAA60669645P8364NN<<<<<<<<",
+      "6409100F3104242AZE<<<<<<<<<<<8",
+      "MAMMADOVA<<NARMIN<<<<<<<<<<<<<"
+    ]
+  }
+}

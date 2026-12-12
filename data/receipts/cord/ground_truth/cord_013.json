@@ -1,0 +1,18 @@
+{
+  "merchant": null,
+  "date": null,
+  "address": null,
+  "total": "51.300",
+  "items": [
+    {
+      "name": "BASO KUAH",
+      "qty": "1",
+      "price": "43.636"
+    },
+    {
+      "name": "A.MINERAL GELAS",
+      "qty": "1",
+      "price": "3,000"
+    }
+  ]
+}

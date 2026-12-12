@@ -1,0 +1,56 @@
+{
+  "engine": "tesseract",
+  "dataset": "data",
+  "documents": 29,
+  "decision_accuracy": 1.0,
+  "FAR_invalid_approved": 0.0,
+  "FRR_genuine_not_approved": 0.0,
+  "fraud_detection_rate": 1.0,
+  "mrz_exact_read_rate_clear_photos": 0.9230769230769231,
+  "field_exact_accuracy_clear_photos": {
+    "surname": 0.038461538461538464,
+    "given_name": 0.46153846153846156,
+    "father_name": 0.8846153846153846,
+    "birth_date": 0.9615384615384616,
+    "sex": 1.0,
+    "document_number": 1.0,
+    "fin": 0.8461538461538461,
+    "issue_date": 1.0,
+    "expiry_date": 1.0
+  },
+  "field_char_accuracy_clear_photos": {
+    "surname": 0.8345695970695971,
+    "given_name": 0.8602564102564103,
+    "father_name": 0.9538461538461538,
+    "birth_date": 0.9615384615384616,
+    "sex": 1.0,
+    "document_number": 1.0,
+    "fin": 0.9809523809523809,
+    "issue_date": 1.0,
+    "expiry_date": 1.0
+  },
+  "name_letters_accuracy_clear_photos": {
+    "surname": 1.0,
+    "given_name": 1.0,
+    "father_name": 0.8846153846153846
+  },
+  "name_correction": true,
+  "avg_seconds_per_document": 5.927206896551724,
+  "per_scenario_accuracy": {
+    "bad_fin_format": 1.0,
+    "bad_mrz_checksum": 1.0,
+    "blurry": 1.0,
+    "dark": 1.0,
+    "expired": 1.0,
+    "expiring_soon": 1.0,
+    "grayscale_copy": 1.0,
+    "tampered_birth_date": 1.0,
+    "underage": 1.0,
+    "valid": 1.0
+  },
+  "confusion_matrix": {
+    "APPROVED->APPROVED": 13,
+    "REJECTED->REJECTED": 12,
+    "REVIEW->REVIEW": 4
+  }
+}

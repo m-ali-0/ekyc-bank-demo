@@ -1,0 +1,21 @@
+{
+  "id": "id_60_expired",
+  "scenario": "expired",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Əliyeva",
+    "given_name": "Aysel",
+    "father_name": "Mayis",
+    "birth_date": "1957-03-27",
+    "sex": "F",
+    "document_number": "AA7156456",
+    "fin": "S3G7UGB",
+    "issue_date": "2016-06-17",
+    "expiry_date": "2026-06-15",
+    "mrz": [
+      "IDAZEAA71564564S3G7UGB<<<<<<<<",
+      "5703270F2606152AZE<<<<<<<<<<<3",
+      "ALIYEVA<<AYSEL<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

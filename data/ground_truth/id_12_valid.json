@@ -1,0 +1,21 @@
+{
+  "id": "id_12_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Cəfərova",
+    "given_name": "Şəhla",
+    "father_name": "Nadir",
+    "birth_date": "1961-07-30",
+    "sex": "F",
+    "document_number": "AA0239732",
+    "fin": "Q8UG6RQ",
+    "issue_date": "2020-11-29",
+    "expiry_date": "2030-11-27",
+    "mrz": [
+      "IDAZEAA02397322Q8UG6RQ<<<<<<<<",
+      "6107303F3011272AZE<<<<<<<<<<<9",
+      "CAFAROVA<<SAHLA<<<<<<<<<<<<<<<"
+    ]
+  }
+}

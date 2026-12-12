@@ -1,0 +1,38 @@
+{
+  "merchant": null,
+  "date": null,
+  "address": null,
+  "total": "281,435",
+  "items": [
+    {
+      "name": "RedVelvet Cheese Slc",
+      "qty": "1",
+      "price": "38,000"
+    },
+    {
+      "name": "Chicken Baked Rice",
+      "qty": "1",
+      "price": "55,000"
+    },
+    {
+      "name": "Fish n Chips",
+      "qty": "1",
+      "price": "65,000"
+    },
+    {
+      "name": "Mushroom Soup",
+      "qty": "1",
+      "price": "35,000"
+    },
+    {
+      "name": "Chamomile",
+      "qty": "1",
+      "price": "25,000"
+    },
+    {
+      "name": "Iced Tea",
+      "qty": "1",
+      "price": "20,000"
+    }
+  ]
+}

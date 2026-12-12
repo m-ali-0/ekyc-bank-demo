@@ -1,0 +1,21 @@
+{
+  "id": "id_54_expired",
+  "scenario": "expired",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Səfərova",
+    "given_name": "Günay",
+    "father_name": "Nadir",
+    "birth_date": "1996-03-27",
+    "sex": "F",
+    "document_number": "AA1071264",
+    "fin": "QJADY8Q",
+    "issue_date": "2016-02-27",
+    "expiry_date": "2026-02-24",
+    "mrz": [
+      "IDAZEAA10712649QJADY8Q<<<<<<<<",
+      "9603275F2602246AZE<<<<<<<<<<<2",
+      "SAFAROVA<<GUNAY<<<<<<<<<<<<<<<"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "id_06_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Rəhimova",
+    "given_name": "Aytən",
+    "father_name": "Nadir",
+    "birth_date": "1982-03-23",
+    "sex": "F",
+    "document_number": "AA6011353",
+    "fin": "NM1UHHQ",
+    "issue_date": "2024-04-13",
+    "expiry_date": "2034-04-11",
+    "mrz": [
+      "IDAZEAA60113539NM1UHHQ<<<<<<<<",
+      "8203232F3404115AZE<<<<<<<<<<<8",
+      "RAHIMOVA<<AYTAN<<<<<<<<<<<<<<<"
+    ]
+  }
+}

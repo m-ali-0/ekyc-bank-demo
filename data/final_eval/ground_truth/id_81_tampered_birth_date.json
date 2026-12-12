@@ -1,0 +1,21 @@
+{
+  "id": "id_81_tampered_birth_date",
+  "scenario": "tampered_birth_date",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Novruzov",
+    "given_name": "Elvin",
+    "father_name": "Elnur",
+    "birth_date": "1985-06-12",
+    "sex": "M",
+    "document_number": "AA2884536",
+    "fin": "07QDCFB",
+    "issue_date": "2021-09-07",
+    "expiry_date": "2031-09-05",
+    "mrz": [
+      "IDAZEAA2884536607QDCFB<<<<<<<<",
+      "9306107M3109052AZE<<<<<<<<<<<2",
+      "NOVRUZOV<<ELVIN<<<<<<<<<<<<<<<"
+    ]
+  }
+}

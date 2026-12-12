@@ -1,0 +1,21 @@
+{
+  "id": "id_19_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Səfərova",
+    "given_name": "Şəhla",
+    "father_name": "Elnur",
+    "birth_date": "1979-10-24",
+    "sex": "F",
+    "document_number": "AA4336274",
+    "fin": "GR5MMH5",
+    "issue_date": "2025-11-18",
+    "expiry_date": "2035-11-16",
+    "mrz": [
+      "IDAZEAA43362749GR5MMH5<<<<<<<<",
+      "7910247F3511163AZE<<<<<<<<<<<2",
+      "SAFAROVA<<SAHLA<<<<<<<<<<<<<<<"
+    ]
+  }
+}

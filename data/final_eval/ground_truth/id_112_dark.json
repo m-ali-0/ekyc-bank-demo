@@ -1,0 +1,21 @@
+{
+  "id": "id_112_dark",
+  "scenario": "dark",
+  "expected_decision": "REVIEW",
+  "fields": {
+    "surname": "Hüseynov",
+    "given_name": "Murad",
+    "father_name": "Elmir",
+    "birth_date": "1980-07-25",
+    "sex": "M",
+    "document_number": "AA8777291",
+    "fin": "BSUSCGW",
+    "issue_date": "2022-04-02",
+    "expiry_date": "2032-03-30",
+    "mrz": [
+      "IDAZEAA87772917BSUSCGW<<<<<<<<",
+      "8007256M3203307AZE<<<<<<<<<<<9",
+      "HUSEYNOV<<MURAD<<<<<<<<<<<<<<<"
+    ]
+  }
+}

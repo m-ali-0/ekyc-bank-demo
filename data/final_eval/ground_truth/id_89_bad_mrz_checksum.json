@@ -1,0 +1,21 @@
+{
+  "id": "id_89_bad_mrz_checksum",
+  "scenario": "bad_mrz_checksum",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Məmmədov",
+    "given_name": "Şahin",
+    "father_name": "Faiq",
+    "birth_date": "1965-10-09",
+    "sex": "M",
+    "document_number": "AA1395740",
+    "fin": "ZYTX8TN",
+    "issue_date": "2022-09-26",
+    "expiry_date": "2032-09-23",
+    "mrz": [
+      "IDAZEAA13957405ZYTX8TN<<<<<<<<",
+      "6510091M3209239AZE<<<<<<<<<<<3",
+      "MAMMADOV<<SAHIN<<<<<<<<<<<<<<<"
+    ]
+  }
+}

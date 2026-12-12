@@ -1,0 +1,21 @@
+{
+  "id": "id_35_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Cəfərov",
+    "given_name": "Nicat",
+    "father_name": "Elmir",
+    "birth_date": "1969-03-19",
+    "sex": "M",
+    "document_number": "AA3343161",
+    "fin": "0HYU85Z",
+    "issue_date": "2025-03-26",
+    "expiry_date": "2035-03-24",
+    "mrz": [
+      "IDAZEAA334316150HYU85Z<<<<<<<<",
+      "6903192M3503247AZE<<<<<<<<<<<3",
+      "CAFAROV<<NICAT<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

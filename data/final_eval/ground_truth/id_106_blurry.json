@@ -1,0 +1,21 @@
+{
+  "id": "id_106_blurry",
+  "scenario": "blurry",
+  "expected_decision": "REVIEW",
+  "fields": {
+    "surname": "Rəhimova",
+    "given_name": "Fidan",
+    "father_name": "Zahir",
+    "birth_date": "2000-07-30",
+    "sex": "F",
+    "document_number": "AA3866721",
+    "fin": "GXWTFNS",
+    "issue_date": "2024-11-29",
+    "expiry_date": "2034-11-27",
+    "mrz": [
+      "IDAZEAA38667219GXWTFNS<<<<<<<<",
+      "0007308F3411274AZE<<<<<<<<<<<6",
+      "RAHIMOVA<<FIDAN<<<<<<<<<<<<<<<"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "id_90_bad_mrz_checksum",
+  "scenario": "bad_mrz_checksum",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Əliyev",
+    "given_name": "Fərid",
+    "father_name": "Rəşad",
+    "birth_date": "1965-03-10",
+    "sex": "M",
+    "document_number": "AA4293187",
+    "fin": "TBEQC6Y",
+    "issue_date": "2024-04-17",
+    "expiry_date": "2034-04-15",
+    "mrz": [
+      "IDAZEAA42931876TBEQC6Y<<<<<<<<",
+      "6503104M3404159AZE<<<<<<<<<<<0",
+      "ALIYEV<<FARID<<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

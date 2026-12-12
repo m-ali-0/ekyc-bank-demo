@@ -1,0 +1,21 @@
+{
+  "id": "id_17_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "İsmayılov",
+    "given_name": "Rəşad",
+    "father_name": "Elmir",
+    "birth_date": "1972-04-11",
+    "sex": "M",
+    "document_number": "AA8248888",
+    "fin": "JU8H57B",
+    "issue_date": "2025-07-04",
+    "expiry_date": "2035-07-02",
+    "mrz": [
+      "IDAZEAA82488880JU8H57B<<<<<<<<",
+      "7204117M3507027AZE<<<<<<<<<<<3",
+      "ISMAYILOV<<RASAD<<<<<<<<<<<<<<"
+    ]
+  }
+}

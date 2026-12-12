@@ -1,0 +1,21 @@
+{
+  "id": "id_40_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Quliyeva",
+    "given_name": "Aytən",
+    "father_name": "Famil",
+    "birth_date": "1971-12-14",
+    "sex": "F",
+    "document_number": "AA0444173",
+    "fin": "6EX306P",
+    "issue_date": "2024-12-30",
+    "expiry_date": "2034-12-28",
+    "mrz": [
+      "IDAZEAA044417356EX306P<<<<<<<<",
+      "7112144F3412282AZE<<<<<<<<<<<1",
+      "QULIYEVA<<AYTAN<<<<<<<<<<<<<<<"
+    ]
+  }
+}

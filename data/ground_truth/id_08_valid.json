@@ -1,0 +1,21 @@
+{
+  "id": "id_08_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Əliyeva",
+    "given_name": "Şəhla",
+    "father_name": "Elnur",
+    "birth_date": "1995-11-22",
+    "sex": "F",
+    "document_number": "AA7140292",
+    "fin": "6BXXLGC",
+    "issue_date": "2025-02-10",
+    "expiry_date": "2035-02-08",
+    "mrz": [
+      "IDAZEAA714029296BXXLGC<<<<<<<<",
+      "9511224F3502088AZE<<<<<<<<<<<2",
+      "ALIYEVA<<SAHLA<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

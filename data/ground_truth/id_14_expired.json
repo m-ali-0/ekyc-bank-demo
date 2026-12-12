@@ -1,0 +1,21 @@
+{
+  "id": "id_14_expired",
+  "scenario": "expired",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Hüseynova",
+    "given_name": "Səbinə",
+    "father_name": "Nadir",
+    "birth_date": "1987-06-27",
+    "sex": "F",
+    "document_number": "AA6697521",
+    "fin": "TFD5ZXT",
+    "issue_date": "2015-03-01",
+    "expiry_date": "2025-02-26",
+    "mrz": [
+      "IDAZEAA66975214TFD5ZXT<<<<<<<<",
+      "8706272F2502265AZE<<<<<<<<<<<5",
+      "HUSEYNOVA<<SABINA<<<<<<<<<<<<<"
+    ]
+  }
+}

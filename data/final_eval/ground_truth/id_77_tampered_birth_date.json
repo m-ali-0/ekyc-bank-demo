@@ -1,0 +1,21 @@
+{
+  "id": "id_77_tampered_birth_date",
+  "scenario": "tampered_birth_date",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Həsənov",
+    "given_name": "Rəşad",
+    "father_name": "Nadir",
+    "birth_date": "1985-11-02",
+    "sex": "M",
+    "document_number": "AA8509554",
+    "fin": "0WSJY20",
+    "issue_date": "2023-04-19",
+    "expiry_date": "2033-04-16",
+    "mrz": [
+      "IDAZEAA850955460WSJY20<<<<<<<<",
+      "8811019M3304167AZE<<<<<<<<<<<7",
+      "HASANOV<<RASAD<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

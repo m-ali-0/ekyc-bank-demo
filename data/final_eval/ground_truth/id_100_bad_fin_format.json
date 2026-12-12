@@ -1,0 +1,21 @@
+{
+  "id": "id_100_bad_fin_format",
+  "scenario": "bad_fin_format",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Səfərov",
+    "given_name": "Orxan",
+    "father_name": "Elnur",
+    "birth_date": "1965-09-01",
+    "sex": "M",
+    "document_number": "AA4250030",
+    "fin": "EPZMW-",
+    "issue_date": "2021-07-14",
+    "expiry_date": "2031-07-12",
+    "mrz": [
+      "IDAZEAA42500302EPZMW<<<<<<<<<<",
+      "6509011M3107128AZE<<<<<<<<<<<4",
+      "SAFAROV<<ORXAN<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "id_84_tampered_birth_date",
+  "scenario": "tampered_birth_date",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Səfərov",
+    "given_name": "Elvin",
+    "father_name": "Zahir",
+    "birth_date": "1983-07-31",
+    "sex": "M",
+    "document_number": "AA3819679",
+    "fin": "0NU3RQ0",
+    "issue_date": "2025-02-09",
+    "expiry_date": "2035-02-07",
+    "mrz": [
+      "IDAZEAA381967930NU3RQ0<<<<<<<<",
+      "9107290M3502077AZE<<<<<<<<<<<7",
+      "SAFAROV<<ELVIN<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

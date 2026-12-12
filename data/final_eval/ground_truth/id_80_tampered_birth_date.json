@@ -1,0 +1,21 @@
+{
+  "id": "id_80_tampered_birth_date",
+  "scenario": "tampered_birth_date",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Əliyeva",
+    "given_name": "Fidan",
+    "father_name": "Elmir",
+    "birth_date": "1961-04-28",
+    "sex": "F",
+    "document_number": "AA2679545",
+    "fin": "5THAV67",
+    "issue_date": "2025-07-14",
+    "expiry_date": "2035-07-12",
+    "mrz": [
+      "IDAZEAA267954565THAV67<<<<<<<<",
+      "6704274F3507120AZE<<<<<<<<<<<3",
+      "ALIYEVA<<FIDAN<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

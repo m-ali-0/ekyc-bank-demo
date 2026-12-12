@@ -1,0 +1,21 @@
+{
+  "id": "id_21_tampered_birth_date",
+  "scenario": "tampered_birth_date",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Hüseynov",
+    "given_name": "Kənan",
+    "father_name": "Rəşad",
+    "birth_date": "1961-08-24",
+    "sex": "M",
+    "document_number": "AA3890463",
+    "fin": "5CCWV6Q",
+    "issue_date": "2025-01-25",
+    "expiry_date": "2035-01-23",
+    "mrz": [
+      "IDAZEAA389046355CCWV6Q<<<<<<<<",
+      "6608235M3501232AZE<<<<<<<<<<<8",
+      "HUSEYNOV<<KANAN<<<<<<<<<<<<<<<"
+    ]
+  }
+}

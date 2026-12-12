@@ -1,0 +1,21 @@
+{
+  "id": "id_115_grayscale_copy",
+  "scenario": "grayscale_copy",
+  "expected_decision": "REVIEW",
+  "fields": {
+    "surname": "Quliyev",
+    "given_name": "Murad",
+    "father_name": "Araz",
+    "birth_date": "1957-08-30",
+    "sex": "M",
+    "document_number": "AA3477374",
+    "fin": "X7UVKBE",
+    "issue_date": "2025-03-23",
+    "expiry_date": "2035-03-21",
+    "mrz": [
+      "IDAZEAA34773745X7UVKBE<<<<<<<<",
+      "5708301M3503214AZE<<<<<<<<<<<2",
+      "QULIYEV<<MURAD<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "id_34_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Quliyev",
+    "given_name": "Orxan",
+    "father_name": "Zamin",
+    "birth_date": "1986-09-15",
+    "sex": "M",
+    "document_number": "AA7930859",
+    "fin": "ESPTW5W",
+    "issue_date": "2019-06-06",
+    "expiry_date": "2029-06-03",
+    "mrz": [
+      "IDAZEAA79308599ESPTW5W<<<<<<<<",
+      "8609155M2906036AZE<<<<<<<<<<<1",
+      "QULIYEV<<ORXAN<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

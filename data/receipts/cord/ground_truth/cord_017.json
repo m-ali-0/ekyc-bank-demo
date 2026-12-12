@@ -1,0 +1,38 @@
+{
+  "merchant": null,
+  "date": null,
+  "address": null,
+  "total": "Rp. 91,000",
+  "items": [
+    {
+      "name": "Goblin's Mace",
+      "qty": "1",
+      "price": "25,000"
+    },
+    {
+      "name": "Mozarella Hot Dog",
+      "qty": "2",
+      "price": "38,000"
+    },
+    {
+      "name": "Chili Pepper Croquette",
+      "qty": "1",
+      "price": "14,000"
+    },
+    {
+      "name": "Cheese Croquette",
+      "qty": "1",
+      "price": "14,000"
+    },
+    {
+      "name": "Plastik Amook",
+      "qty": "1",
+      "price": "0"
+    },
+    {
+      "name": "Plastik Putih Take Away",
+      "qty": "1",
+      "price": "0"
+    }
+  ]
+}

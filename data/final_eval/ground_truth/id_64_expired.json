@@ -1,0 +1,21 @@
+{
+  "id": "id_64_expired",
+  "scenario": "expired",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Quliyeva",
+    "given_name": "Nigar",
+    "father_name": "Zahir",
+    "birth_date": "1996-10-03",
+    "sex": "F",
+    "document_number": "AA2689273",
+    "fin": "2S5YC68",
+    "issue_date": "2015-10-30",
+    "expiry_date": "2025-10-27",
+    "mrz": [
+      "IDAZEAA268927352S5YC68<<<<<<<<",
+      "9610035F2510273AZE<<<<<<<<<<<3",
+      "QULIYEVA<<NIGAR<<<<<<<<<<<<<<<"
+    ]
+  }
+}

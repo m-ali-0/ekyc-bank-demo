@@ -1,0 +1,21 @@
+{
+  "id": "id_09_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Əliyeva",
+    "given_name": "Şəhla",
+    "father_name": "Zahir",
+    "birth_date": "1998-06-18",
+    "sex": "F",
+    "document_number": "AA8929522",
+    "fin": "QH10EDT",
+    "issue_date": "2021-09-26",
+    "expiry_date": "2031-09-24",
+    "mrz": [
+      "IDAZEAA89295229QH10EDT<<<<<<<<",
+      "9806180F3109247AZE<<<<<<<<<<<8",
+      "ALIYEVA<<SAHLA<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

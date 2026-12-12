@@ -1,0 +1,21 @@
+{
+  "id": "id_39_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Həsənova",
+    "given_name": "Aysel",
+    "father_name": "Faiq",
+    "birth_date": "1960-12-17",
+    "sex": "F",
+    "document_number": "AA5982314",
+    "fin": "41MNPNP",
+    "issue_date": "2021-02-03",
+    "expiry_date": "2031-02-01",
+    "mrz": [
+      "IDAZEAA5982314241MNPNP<<<<<<<<",
+      "6012177F3102019AZE<<<<<<<<<<<9",
+      "HASANOVA<<AYSEL<<<<<<<<<<<<<<<"
+    ]
+  }
+}

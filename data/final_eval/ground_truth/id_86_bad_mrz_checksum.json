@@ -1,0 +1,21 @@
+{
+  "id": "id_86_bad_mrz_checksum",
+  "scenario": "bad_mrz_checksum",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Novruzov",
+    "given_name": "Murad",
+    "father_name": "Elmir",
+    "birth_date": "1987-05-28",
+    "sex": "M",
+    "document_number": "AA8233461",
+    "fin": "N7PDYG8",
+    "issue_date": "2023-09-12",
+    "expiry_date": "2033-09-09",
+    "mrz": [
+      "IDAZEAA82334611N7PDYG8<<<<<<<<",
+      "8705285M3309092AZE<<<<<<<<<<<2",
+      "NOVRUZOV<<MURAD<<<<<<<<<<<<<<<"
+    ]
+  }
+}

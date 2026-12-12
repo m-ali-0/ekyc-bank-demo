@@ -1,0 +1,21 @@
+{
+  "id": "id_82_tampered_birth_date",
+  "scenario": "tampered_birth_date",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Səfərova",
+    "given_name": "Lalə",
+    "father_name": "Famil",
+    "birth_date": "1975-05-12",
+    "sex": "F",
+    "document_number": "AA9095119",
+    "fin": "Z2SGV0G",
+    "issue_date": "2021-09-22",
+    "expiry_date": "2031-09-20",
+    "mrz": [
+      "IDAZEAA90951190Z2SGV0G<<<<<<<<",
+      "8305103F3109203AZE<<<<<<<<<<<8",
+      "SAFAROVA<<LALA<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

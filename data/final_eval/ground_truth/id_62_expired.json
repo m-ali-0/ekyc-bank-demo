@@ -1,0 +1,21 @@
+{
+  "id": "id_62_expired",
+  "scenario": "expired",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Səfərova",
+    "given_name": "Fidan",
+    "father_name": "Famil",
+    "birth_date": "1956-12-16",
+    "sex": "F",
+    "document_number": "AA0426124",
+    "fin": "ZTYSALQ",
+    "issue_date": "2015-01-22",
+    "expiry_date": "2025-01-19",
+    "mrz": [
+      "IDAZEAA04261247ZTYSALQ<<<<<<<<",
+      "5612167F2501198AZE<<<<<<<<<<<5",
+      "SAFAROVA<<FIDAN<<<<<<<<<<<<<<<"
+    ]
+  }
+}

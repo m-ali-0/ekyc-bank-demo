@@ -1,0 +1,21 @@
+{
+  "id": "id_98_bad_fin_format",
+  "scenario": "bad_fin_format",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Səfərova",
+    "given_name": "Lalə",
+    "father_name": "Elmir",
+    "birth_date": "1997-04-19",
+    "sex": "F",
+    "document_number": "AA5616985",
+    "fin": "V3QY8-",
+    "issue_date": "2019-05-07",
+    "expiry_date": "2029-05-04",
+    "mrz": [
+      "IDAZEAA56169858V3QY8<<<<<<<<<<",
+      "9704194F2905040AZE<<<<<<<<<<<6",
+      "SAFAROVA<<LALA<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

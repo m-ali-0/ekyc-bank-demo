@@ -1,0 +1,21 @@
+{
+  "id": "id_68_underage",
+  "scenario": "underage",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "İsmayılova",
+    "given_name": "Günay",
+    "father_name": "Mayis",
+    "birth_date": "2009-06-19",
+    "sex": "F",
+    "document_number": "AA4230786",
+    "fin": "RQ00L8Z",
+    "issue_date": "2019-03-05",
+    "expiry_date": "2029-03-02",
+    "mrz": [
+      "IDAZEAA42307866RQ00L8Z<<<<<<<<",
+      "0906191F2903024AZE<<<<<<<<<<<9",
+      "ISMAYILOVA<<GUNAY<<<<<<<<<<<<<"
+    ]
+  }
+}

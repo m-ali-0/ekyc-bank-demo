@@ -1,0 +1,21 @@
+{
+  "id": "id_47_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Hüseynov",
+    "given_name": "Rəşad",
+    "father_name": "Elmir",
+    "birth_date": "1961-10-30",
+    "sex": "M",
+    "document_number": "AA4024964",
+    "fin": "N376WZF",
+    "issue_date": "2024-06-03",
+    "expiry_date": "2034-06-01",
+    "mrz": [
+      "IDAZEAA40249649N376WZF<<<<<<<<",
+      "6110305M3406016AZE<<<<<<<<<<<3",
+      "HUSEYNOV<<RASAD<<<<<<<<<<<<<<<"
+    ]
+  }
+}

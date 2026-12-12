@@ -1,0 +1,21 @@
+{
+  "id": "id_03_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "İsmayılov",
+    "given_name": "Şahin",
+    "father_name": "Elnur",
+    "birth_date": "2003-11-21",
+    "sex": "M",
+    "document_number": "AA9959107",
+    "fin": "QXSQQWR",
+    "issue_date": "2020-06-04",
+    "expiry_date": "2030-06-02",
+    "mrz": [
+      "IDAZEAA99591070QXSQQWR<<<<<<<<",
+      "0311214M3006025AZE<<<<<<<<<<<0",
+      "ISMAYILOV<<SAHIN<<<<<<<<<<<<<<"
+    ]
+  }
+}

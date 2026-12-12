@@ -1,0 +1,21 @@
+{
+  "id": "id_25_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Məmmədov",
+    "given_name": "Orxan",
+    "father_name": "Elmir",
+    "birth_date": "1964-08-24",
+    "sex": "M",
+    "document_number": "AA4348117",
+    "fin": "SGLH9LJ",
+    "issue_date": "2022-03-12",
+    "expiry_date": "2032-03-09",
+    "mrz": [
+      "IDAZEAA43481172SGLH9LJ<<<<<<<<",
+      "6408240M3203097AZE<<<<<<<<<<<7",
+      "MAMMADOV<<ORXAN<<<<<<<<<<<<<<<"
+    ]
+  }
+}

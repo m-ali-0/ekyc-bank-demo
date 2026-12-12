@@ -1,0 +1,21 @@
+{
+  "id": "id_24_bad_fin_format",
+  "scenario": "bad_fin_format",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Səfərova",
+    "given_name": "Nərmin",
+    "father_name": "Elmir",
+    "birth_date": "1990-08-23",
+    "sex": "F",
+    "document_number": "AA0216022",
+    "fin": "CPV16-",
+    "issue_date": "2021-08-03",
+    "expiry_date": "2031-08-01",
+    "mrz": [
+      "IDAZEAA02160221CPV16<<<<<<<<<<",
+      "9008238F3108011AZE<<<<<<<<<<<5",
+      "SAFAROVA<<NARMIN<<<<<<<<<<<<<<"
+    ]
+  }
+}

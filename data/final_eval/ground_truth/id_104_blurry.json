@@ -1,0 +1,21 @@
+{
+  "id": "id_104_blurry",
+  "scenario": "blurry",
+  "expected_decision": "REVIEW",
+  "fields": {
+    "surname": "Cəfərov",
+    "given_name": "Rəşad",
+    "father_name": "Mayis",
+    "birth_date": "1957-06-13",
+    "sex": "M",
+    "document_number": "AA4583439",
+    "fin": "4R1QZL9",
+    "issue_date": "2020-06-20",
+    "expiry_date": "2030-06-18",
+    "mrz": [
+      "IDAZEAA458343924R1QZL9<<<<<<<<",
+      "5706134M3006184AZE<<<<<<<<<<<7",
+      "CAFAROV<<RASAD<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

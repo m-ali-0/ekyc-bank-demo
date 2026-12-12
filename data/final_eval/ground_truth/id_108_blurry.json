@@ -1,0 +1,21 @@
+{
+  "id": "id_108_blurry",
+  "scenario": "blurry",
+  "expected_decision": "REVIEW",
+  "fields": {
+    "surname": "Səfərov",
+    "given_name": "Tural",
+    "father_name": "Nadir",
+    "birth_date": "1998-06-11",
+    "sex": "M",
+    "document_number": "AA0438044",
+    "fin": "D6SBPQ8",
+    "issue_date": "2019-11-07",
+    "expiry_date": "2029-11-04",
+    "mrz": [
+      "IDAZEAA04380441D6SBPQ8<<<<<<<<",
+      "9806113M2911043AZE<<<<<<<<<<<7",
+      "SAFAROV<<TURAL<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

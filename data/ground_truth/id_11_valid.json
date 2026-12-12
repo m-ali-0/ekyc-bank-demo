@@ -1,0 +1,21 @@
+{
+  "id": "id_11_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Əliyev",
+    "given_name": "Orxan",
+    "father_name": "Famil",
+    "birth_date": "1967-07-02",
+    "sex": "M",
+    "document_number": "AA8394463",
+    "fin": "KV8X6CL",
+    "issue_date": "2024-10-01",
+    "expiry_date": "2034-09-29",
+    "mrz": [
+      "IDAZEAA83944639KV8X6CL<<<<<<<<",
+      "6707024M3409291AZE<<<<<<<<<<<5",
+      "ALIYEV<<ORXAN<<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

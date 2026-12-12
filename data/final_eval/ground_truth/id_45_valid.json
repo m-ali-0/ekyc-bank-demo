@@ -1,0 +1,21 @@
+{
+  "id": "id_45_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Rəhimova",
+    "given_name": "Günay",
+    "father_name": "Rəşad",
+    "birth_date": "1980-07-04",
+    "sex": "F",
+    "document_number": "AA2826516",
+    "fin": "YQ3LJHJ",
+    "issue_date": "2025-01-11",
+    "expiry_date": "2035-01-09",
+    "mrz": [
+      "IDAZEAA28265164YQ3LJHJ<<<<<<<<",
+      "8007049F3501092AZE<<<<<<<<<<<7",
+      "RAHIMOVA<<GUNAY<<<<<<<<<<<<<<<"
+    ]
+  }
+}

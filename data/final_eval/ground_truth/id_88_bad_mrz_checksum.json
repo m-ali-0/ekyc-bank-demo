@@ -1,0 +1,21 @@
+{
+  "id": "id_88_bad_mrz_checksum",
+  "scenario": "bad_mrz_checksum",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Hüseynov",
+    "given_name": "Orxan",
+    "father_name": "Elmir",
+    "birth_date": "1994-05-21",
+    "sex": "M",
+    "document_number": "AA9142813",
+    "fin": "P0M6B81",
+    "issue_date": "2019-02-04",
+    "expiry_date": "2029-02-01",
+    "mrz": [
+      "IDAZEAA91428132P0M6B81<<<<<<<<",
+      "9405218M2902016AZE<<<<<<<<<<<5",
+      "HUSEYNOV<<ORXAN<<<<<<<<<<<<<<<"
+    ]
+  }
+}

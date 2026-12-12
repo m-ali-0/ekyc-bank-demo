@@ -1,0 +1,21 @@
+{
+  "id": "id_29_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Hüseynov",
+    "given_name": "Elvin",
+    "father_name": "Nadir",
+    "birth_date": "2005-09-28",
+    "sex": "M",
+    "document_number": "AA5901783",
+    "fin": "UFD93VE",
+    "issue_date": "2023-12-29",
+    "expiry_date": "2033-12-26",
+    "mrz": [
+      "IDAZEAA59017835UFD93VE<<<<<<<<",
+      "0509282M3312267AZE<<<<<<<<<<<9",
+      "HUSEYNOV<<ELVIN<<<<<<<<<<<<<<<"
+    ]
+  }
+}

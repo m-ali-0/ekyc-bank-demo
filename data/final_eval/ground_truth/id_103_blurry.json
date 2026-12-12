@@ -1,0 +1,21 @@
+{
+  "id": "id_103_blurry",
+  "scenario": "blurry",
+  "expected_decision": "REVIEW",
+  "fields": {
+    "surname": "Həsənova",
+    "given_name": "Günay",
+    "father_name": "Araz",
+    "birth_date": "1987-10-29",
+    "sex": "F",
+    "document_number": "AA9570937",
+    "fin": "D2J2CMB",
+    "issue_date": "2023-08-10",
+    "expiry_date": "2033-08-07",
+    "mrz": [
+      "IDAZEAA95709374D2J2CMB<<<<<<<<",
+      "8710293F3308073AZE<<<<<<<<<<<9",
+      "HASANOVA<<GUNAY<<<<<<<<<<<<<<<"
+    ]
+  }
+}

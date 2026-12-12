@@ -1,0 +1,21 @@
+{
+  "id": "id_02_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Cəfərov",
+    "given_name": "Şahin",
+    "father_name": "Faiq",
+    "birth_date": "1975-09-07",
+    "sex": "M",
+    "document_number": "AA0965325",
+    "fin": "3S1LXQ0",
+    "issue_date": "2023-05-31",
+    "expiry_date": "2033-05-28",
+    "mrz": [
+      "IDAZEAA096532583S1LXQ0<<<<<<<<",
+      "7509074M3305289AZE<<<<<<<<<<<6",
+      "CAFAROV<<SAHIN<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

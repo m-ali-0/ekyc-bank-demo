@@ -1,0 +1,21 @@
+{
+  "id": "id_16_expired",
+  "scenario": "expired",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Hüseynova",
+    "given_name": "Fidan",
+    "father_name": "Elmir",
+    "birth_date": "2006-11-23",
+    "sex": "F",
+    "document_number": "AA1405987",
+    "fin": "GDS6254",
+    "issue_date": "2016-02-20",
+    "expiry_date": "2026-02-17",
+    "mrz": [
+      "IDAZEAA14059878GDS6254<<<<<<<<",
+      "0611235F2602176AZE<<<<<<<<<<<2",
+      "HUSEYNOVA<<FIDAN<<<<<<<<<<<<<<"
+    ]
+  }
+}

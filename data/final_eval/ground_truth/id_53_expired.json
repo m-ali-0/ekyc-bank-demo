@@ -1,0 +1,21 @@
+{
+  "id": "id_53_expired",
+  "scenario": "expired",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Əliyev",
+    "given_name": "Kənan",
+    "father_name": "Elmir",
+    "birth_date": "1969-05-29",
+    "sex": "M",
+    "document_number": "AA2320308",
+    "fin": "CRY4T5P",
+    "issue_date": "2016-04-22",
+    "expiry_date": "2026-04-20",
+    "mrz": [
+      "IDAZEAA23203088CRY4T5P<<<<<<<<",
+      "6905299M2604206AZE<<<<<<<<<<<8",
+      "ALIYEV<<KANAN<<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "id_13_expiring_soon",
+  "scenario": "expiring_soon",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Rəhimova",
+    "given_name": "Aysel",
+    "father_name": "Mayis",
+    "birth_date": "2006-10-02",
+    "sex": "F",
+    "document_number": "AA3267715",
+    "fin": "M76HB3K",
+    "issue_date": "2016-12-23",
+    "expiry_date": "2026-12-21",
+    "mrz": [
+      "IDAZEAA32677159M76HB3K<<<<<<<<",
+      "0610021F2612214AZE<<<<<<<<<<<0",
+      "RAHIMOVA<<AYSEL<<<<<<<<<<<<<<<"
+    ]
+  }
+}

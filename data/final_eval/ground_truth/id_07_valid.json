@@ -1,0 +1,21 @@
+{
+  "id": "id_07_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Əliyeva",
+    "given_name": "Aytən",
+    "father_name": "Famil",
+    "birth_date": "2007-06-20",
+    "sex": "F",
+    "document_number": "AA1682531",
+    "fin": "MK5JA8Z",
+    "issue_date": "2022-06-28",
+    "expiry_date": "2032-06-25",
+    "mrz": [
+      "IDAZEAA16825314MK5JA8Z<<<<<<<<",
+      "0706209F3206250AZE<<<<<<<<<<<7",
+      "ALIYEVA<<AYTAN<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

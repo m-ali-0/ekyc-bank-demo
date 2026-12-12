@@ -1,0 +1,13 @@
+{
+  "merchant": null,
+  "date": null,
+  "address": null,
+  "total": "111,000",
+  "items": [
+    {
+      "name": "Kupon 15",
+      "qty": null,
+      "price": "100,000"
+    }
+  ]
+}

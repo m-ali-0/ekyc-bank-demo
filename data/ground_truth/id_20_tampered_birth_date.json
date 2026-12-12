@@ -1,0 +1,21 @@
+{
+  "id": "id_20_tampered_birth_date",
+  "scenario": "tampered_birth_date",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Rəhimova",
+    "given_name": "Fidan",
+    "father_name": "Faiq",
+    "birth_date": "1963-04-13",
+    "sex": "F",
+    "document_number": "AA0792061",
+    "fin": "4APU7D4",
+    "issue_date": "2023-02-01",
+    "expiry_date": "2033-01-29",
+    "mrz": [
+      "IDAZEAA079206174APU7D4<<<<<<<<",
+      "7104114F3301292AZE<<<<<<<<<<<5",
+      "RAHIMOVA<<FIDAN<<<<<<<<<<<<<<<"
+    ]
+  }
+}

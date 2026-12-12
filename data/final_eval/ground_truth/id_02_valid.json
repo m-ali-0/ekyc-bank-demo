@@ -1,0 +1,21 @@
+{
+  "id": "id_02_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Məmmədov",
+    "given_name": "Şahin",
+    "father_name": "Rəşad",
+    "birth_date": "1976-03-01",
+    "sex": "M",
+    "document_number": "AA9929408",
+    "fin": "0B9H2WS",
+    "issue_date": "2021-07-30",
+    "expiry_date": "2031-07-28",
+    "mrz": [
+      "IDAZEAA992940830B9H2WS<<<<<<<<",
+      "7603019M3107287AZE<<<<<<<<<<<1",
+      "MAMMADOV<<SAHIN<<<<<<<<<<<<<<<"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "id_96_bad_fin_format",
+  "scenario": "bad_fin_format",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Cəfərov",
+    "given_name": "Fərid",
+    "father_name": "Mayis",
+    "birth_date": "1963-09-04",
+    "sex": "M",
+    "document_number": "AA7056079",
+    "fin": "VTZYL-",
+    "issue_date": "2020-02-16",
+    "expiry_date": "2030-02-13",
+    "mrz": [
+      "IDAZEAA70560798VTZYL<<<<<<<<<<",
+      "6309048M3002131AZE<<<<<<<<<<<6",
+      "CAFAROV<<FARID<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "id_102_blurry",
+  "scenario": "blurry",
+  "expected_decision": "REVIEW",
+  "fields": {
+    "surname": "Məmmədov",
+    "given_name": "Əli",
+    "father_name": "Famil",
+    "birth_date": "1999-11-19",
+    "sex": "M",
+    "document_number": "AA2600703",
+    "fin": "EJ3M63S",
+    "issue_date": "2025-08-19",
+    "expiry_date": "2035-08-17",
+    "mrz": [
+      "IDAZEAA26007036EJ3M63S<<<<<<<<",
+      "9911190M3508172AZE<<<<<<<<<<<3",
+      "MAMMADOV<<ALI<<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

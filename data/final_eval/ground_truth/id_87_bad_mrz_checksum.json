@@ -1,0 +1,21 @@
+{
+  "id": "id_87_bad_mrz_checksum",
+  "scenario": "bad_mrz_checksum",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Rəhimov",
+    "given_name": "Murad",
+    "father_name": "Elnur",
+    "birth_date": "1988-11-15",
+    "sex": "M",
+    "document_number": "AA7354731",
+    "fin": "S1THD2U",
+    "issue_date": "2020-05-18",
+    "expiry_date": "2030-05-16",
+    "mrz": [
+      "IDAZEAA73547316S1THD2U<<<<<<<<",
+      "8811154M3005165AZE<<<<<<<<<<<8",
+      "RAHIMOV<<MURAD<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

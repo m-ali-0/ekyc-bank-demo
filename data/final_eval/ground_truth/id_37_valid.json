@@ -1,0 +1,21 @@
+{
+  "id": "id_37_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Səfərova",
+    "given_name": "Aytən",
+    "father_name": "Zahir",
+    "birth_date": "1964-03-13",
+    "sex": "F",
+    "document_number": "AA6436771",
+    "fin": "UTHVA5T",
+    "issue_date": "2021-06-24",
+    "expiry_date": "2031-06-22",
+    "mrz": [
+      "IDAZEAA64367710UTHVA5T<<<<<<<<",
+      "6403131F3106224AZE<<<<<<<<<<<9",
+      "SAFAROVA<<AYTAN<<<<<<<<<<<<<<<"
+    ]
+  }
+}

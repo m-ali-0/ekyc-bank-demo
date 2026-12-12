@@ -1,0 +1,21 @@
+{
+  "id": "id_50_expiring_soon",
+  "scenario": "expiring_soon",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Quliyeva",
+    "given_name": "Səbinə",
+    "father_name": "Elmir",
+    "birth_date": "1979-06-18",
+    "sex": "F",
+    "document_number": "AA3074335",
+    "fin": "A02EQX8",
+    "issue_date": "2016-12-22",
+    "expiry_date": "2026-12-20",
+    "mrz": [
+      "IDAZEAA30743353A02EQX8<<<<<<<<",
+      "7906189F2612203AZE<<<<<<<<<<<9",
+      "QULIYEVA<<SABINA<<<<<<<<<<<<<<"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "merchant": null,
+  "date": null,
+  "address": null,
+  "total": "50,000",
+  "items": [
+    {
+      "name": "[REG] BLACK SAKURA",
+      "qty": "1",
+      "price": "45,455"
+    }
+  ]
+}

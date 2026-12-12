@@ -1,0 +1,21 @@
+{
+  "id": "id_31_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Hüseynov",
+    "given_name": "Fərid",
+    "father_name": "Mayis",
+    "birth_date": "1966-11-17",
+    "sex": "M",
+    "document_number": "AA7301947",
+    "fin": "64FSJBX",
+    "issue_date": "2025-02-26",
+    "expiry_date": "2035-02-24",
+    "mrz": [
+      "IDAZEAA7301947164FSJBX<<<<<<<<",
+      "6611178M3502240AZE<<<<<<<<<<<8",
+      "HUSEYNOV<<FARID<<<<<<<<<<<<<<<"
+    ]
+  }
+}

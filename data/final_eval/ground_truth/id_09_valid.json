@@ -1,0 +1,21 @@
+{
+  "id": "id_09_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Səfərova",
+    "given_name": "Lalə",
+    "father_name": "Famil",
+    "birth_date": "2007-02-19",
+    "sex": "F",
+    "document_number": "AA5348712",
+    "fin": "ZY10Q1D",
+    "issue_date": "2019-07-03",
+    "expiry_date": "2029-06-30",
+    "mrz": [
+      "IDAZEAA53487120ZY10Q1D<<<<<<<<",
+      "0702197F2906302AZE<<<<<<<<<<<0",
+      "SAFAROVA<<LALA<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

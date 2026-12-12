@@ -1,0 +1,21 @@
+{
+  "id": "id_92_bad_mrz_checksum",
+  "scenario": "bad_mrz_checksum",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Cəfərov",
+    "given_name": "Şahin",
+    "father_name": "Nadir",
+    "birth_date": "1968-06-24",
+    "sex": "M",
+    "document_number": "AA8093578",
+    "fin": "6RM7M3R",
+    "issue_date": "2022-02-05",
+    "expiry_date": "2032-02-03",
+    "mrz": [
+      "IDAZEAA809357826RM7M3R<<<<<<<<",
+      "6806246M3202034AZE<<<<<<<<<<<0",
+      "CAFAROV<<SAHIN<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

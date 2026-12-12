@@ -1,0 +1,21 @@
+{
+  "id": "id_44_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Həsənov",
+    "given_name": "Nicat",
+    "father_name": "Famil",
+    "birth_date": "1973-08-21",
+    "sex": "M",
+    "document_number": "AA8370899",
+    "fin": "2FRJYUT",
+    "issue_date": "2018-12-29",
+    "expiry_date": "2028-12-26",
+    "mrz": [
+      "IDAZEAA837089922FRJYUT<<<<<<<<",
+      "7308211M2812265AZE<<<<<<<<<<<4",
+      "HASANOV<<NICAT<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

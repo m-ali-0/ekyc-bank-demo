@@ -1,0 +1,21 @@
+{
+  "id": "id_18_underage",
+  "scenario": "underage",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Novruzov",
+    "given_name": "Orxan",
+    "father_name": "Nadir",
+    "birth_date": "2010-04-03",
+    "sex": "M",
+    "document_number": "AA8022582",
+    "fin": "EB5Q40T",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2035-04-10",
+    "mrz": [
+      "IDAZEAA80225827EB5Q40T<<<<<<<<",
+      "1004038M3504107AZE<<<<<<<<<<<9",
+      "NOVRUZOV<<ORXAN<<<<<<<<<<<<<<<"
+    ]
+  }
+}

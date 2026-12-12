@@ -1,0 +1,13 @@
+{
+  "merchant": null,
+  "date": null,
+  "address": null,
+  "total": null,
+  "items": [
+    {
+      "name": "Bumbu Kaldu Ayam 1",
+      "qty": null,
+      "price": "36000"
+    }
+  ]
+}

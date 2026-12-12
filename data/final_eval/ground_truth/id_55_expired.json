@@ -1,0 +1,21 @@
+{
+  "id": "id_55_expired",
+  "scenario": "expired",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Cəfərova",
+    "given_name": "Lalə",
+    "father_name": "Rəşad",
+    "birth_date": "1957-10-20",
+    "sex": "F",
+    "document_number": "AA3424550",
+    "fin": "DE13GT9",
+    "issue_date": "2015-03-10",
+    "expiry_date": "2025-03-07",
+    "mrz": [
+      "IDAZEAA34245501DE13GT9<<<<<<<<",
+      "5710203F2503077AZE<<<<<<<<<<<1",
+      "CAFAROVA<<LALA<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "merchant": null,
+  "date": null,
+  "address": null,
+  "total": "11,000",
+  "items": [
+    {
+      "name": "DONAT GULA",
+      "qty": "1X",
+      "price": "11,000"
+    }
+  ]
+}

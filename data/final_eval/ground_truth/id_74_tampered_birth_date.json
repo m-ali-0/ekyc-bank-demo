@@ -1,0 +1,21 @@
+{
+  "id": "id_74_tampered_birth_date",
+  "scenario": "tampered_birth_date",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Novruzova",
+    "given_name": "Fidan",
+    "father_name": "Famil",
+    "birth_date": "1992-03-28",
+    "sex": "F",
+    "document_number": "AA5026598",
+    "fin": "ZYSXQTN",
+    "issue_date": "2023-07-13",
+    "expiry_date": "2033-07-10",
+    "mrz": [
+      "IDAZEAA50265987ZYSXQTN<<<<<<<<",
+      "9503283F3307102AZE<<<<<<<<<<<6",
+      "NOVRUZOVA<<FIDAN<<<<<<<<<<<<<<"
+    ]
+  }
+}

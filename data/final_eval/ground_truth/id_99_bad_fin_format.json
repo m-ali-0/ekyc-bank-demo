@@ -1,0 +1,21 @@
+{
+  "id": "id_99_bad_fin_format",
+  "scenario": "bad_fin_format",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Həsənova",
+    "given_name": "Ləman",
+    "father_name": "Araz",
+    "birth_date": "2007-11-15",
+    "sex": "F",
+    "document_number": "AA1349980",
+    "fin": "9BTCQ-",
+    "issue_date": "2023-11-13",
+    "expiry_date": "2033-11-10",
+    "mrz": [
+      "IDAZEAA134998009BTCQ<<<<<<<<<<",
+      "0711157F3311101AZE<<<<<<<<<<<3",
+      "HASANOVA<<LAMAN<<<<<<<<<<<<<<<"
+    ]
+  }
+}

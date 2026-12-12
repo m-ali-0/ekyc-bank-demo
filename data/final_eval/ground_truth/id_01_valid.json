@@ -1,0 +1,21 @@
+{
+  "id": "id_01_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Əliyev",
+    "given_name": "Elvin",
+    "father_name": "Rəşad",
+    "birth_date": "1999-08-31",
+    "sex": "M",
+    "document_number": "AA9948308",
+    "fin": "F64EUPM",
+    "issue_date": "2023-03-14",
+    "expiry_date": "2033-03-11",
+    "mrz": [
+      "IDAZEAA99483081F64EUPM<<<<<<<<",
+      "9908316M3303115AZE<<<<<<<<<<<0",
+      "ALIYEV<<ELVIN<<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

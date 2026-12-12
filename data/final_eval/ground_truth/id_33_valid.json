@@ -1,0 +1,21 @@
+{
+  "id": "id_33_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Hüseynova",
+    "given_name": "Səbinə",
+    "father_name": "Nadir",
+    "birth_date": "1995-06-29",
+    "sex": "F",
+    "document_number": "AA9346339",
+    "fin": "BLJDWJ8",
+    "issue_date": "2026-05-11",
+    "expiry_date": "2036-05-08",
+    "mrz": [
+      "IDAZEAA93463397BLJDWJ8<<<<<<<<",
+      "9506295F3605082AZE<<<<<<<<<<<7",
+      "HUSEYNOVA<<SABINA<<<<<<<<<<<<<"
+    ]
+  }
+}

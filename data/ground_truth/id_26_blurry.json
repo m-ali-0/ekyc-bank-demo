@@ -1,0 +1,21 @@
+{
+  "id": "id_26_blurry",
+  "scenario": "blurry",
+  "expected_decision": "REVIEW",
+  "fields": {
+    "surname": "Cəfərova",
+    "given_name": "Ləman",
+    "father_name": "Zamin",
+    "birth_date": "1970-09-23",
+    "sex": "F",
+    "document_number": "AA6911694",
+    "fin": "ZCMLT4P",
+    "issue_date": "2025-08-10",
+    "expiry_date": "2035-08-08",
+    "mrz": [
+      "IDAZEAA69116946ZCMLT4P<<<<<<<<",
+      "7009231F3508080AZE<<<<<<<<<<<8",
+      "CAFAROVA<<LAMAN<<<<<<<<<<<<<<<"
+    ]
+  }
+}

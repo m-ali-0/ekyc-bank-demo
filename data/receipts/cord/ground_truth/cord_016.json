@@ -1,0 +1,18 @@
+{
+  "merchant": null,
+  "date": null,
+  "address": null,
+  "total": "70,000",
+  "items": [
+    {
+      "name": "[LG] BLACK SAKURA",
+      "qty": "1",
+      "price": "59,091"
+    },
+    {
+      "name": "IVINERAL WATER (bundling) 5k",
+      "qty": "1",
+      "price": "4,545"
+    }
+  ]
+}

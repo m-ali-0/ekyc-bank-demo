@@ -1,0 +1,21 @@
+{
+  "id": "id_25_bad_fin_format",
+  "scenario": "bad_fin_format",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Əliyev",
+    "given_name": "Fərid",
+    "father_name": "Rəşad",
+    "birth_date": "1990-08-21",
+    "sex": "M",
+    "document_number": "AA9643117",
+    "fin": "VQXYK-",
+    "issue_date": "2020-06-27",
+    "expiry_date": "2030-06-25",
+    "mrz": [
+      "IDAZEAA96431173VQXYK<<<<<<<<<<",
+      "9008216M3006254AZE<<<<<<<<<<<6",
+      "ALIYEV<<FARID<<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

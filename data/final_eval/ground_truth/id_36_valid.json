@@ -1,0 +1,21 @@
+{
+  "id": "id_36_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Quliyeva",
+    "given_name": "Nigar",
+    "father_name": "Faiq",
+    "birth_date": "1998-03-19",
+    "sex": "F",
+    "document_number": "AA8622976",
+    "fin": "P5F7FAS",
+    "issue_date": "2018-12-30",
+    "expiry_date": "2028-12-27",
+    "mrz": [
+      "IDAZEAA86229768P5F7FAS<<<<<<<<",
+      "9803190F2812276AZE<<<<<<<<<<<1",
+      "QULIYEVA<<NIGAR<<<<<<<<<<<<<<<"
+    ]
+  }
+}

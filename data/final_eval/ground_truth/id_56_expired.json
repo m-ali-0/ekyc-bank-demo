@@ -1,0 +1,21 @@
+{
+  "id": "id_56_expired",
+  "scenario": "expired",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Rəhimov",
+    "given_name": "Şahin",
+    "father_name": "Elnur",
+    "birth_date": "1973-06-27",
+    "sex": "M",
+    "document_number": "AA6745962",
+    "fin": "24R9YVL",
+    "issue_date": "2016-01-08",
+    "expiry_date": "2026-01-05",
+    "mrz": [
+      "IDAZEAA6745962524R9YVL<<<<<<<<",
+      "7306273M2601054AZE<<<<<<<<<<<6",
+      "RAHIMOV<<SAHIN<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

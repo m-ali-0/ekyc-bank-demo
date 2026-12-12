@@ -1,0 +1,21 @@
+{
+  "id": "id_71_underage",
+  "scenario": "underage",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Səfərov",
+    "given_name": "Şahin",
+    "father_name": "Araz",
+    "birth_date": "2010-06-06",
+    "sex": "M",
+    "document_number": "AA0574729",
+    "fin": "UER7LX9",
+    "issue_date": "2023-10-14",
+    "expiry_date": "2033-10-11",
+    "mrz": [
+      "IDAZEAA05747294UER7LX9<<<<<<<<",
+      "1006065M3310115AZE<<<<<<<<<<<5",
+      "SAFAROV<<SAHIN<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

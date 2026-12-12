@@ -1,0 +1,21 @@
+{
+  "id": "id_04_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "İsmayılov",
+    "given_name": "Əli",
+    "father_name": "Araz",
+    "birth_date": "1984-04-13",
+    "sex": "M",
+    "document_number": "AA5440683",
+    "fin": "S947WM9",
+    "issue_date": "2025-12-12",
+    "expiry_date": "2035-12-10",
+    "mrz": [
+      "IDAZEAA54406834S947WM9<<<<<<<<",
+      "8404132M3512104AZE<<<<<<<<<<<9",
+      "ISMAYILOV<<ALI<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

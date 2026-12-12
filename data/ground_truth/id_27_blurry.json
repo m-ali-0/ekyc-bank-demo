@@ -1,0 +1,21 @@
+{
+  "id": "id_27_blurry",
+  "scenario": "blurry",
+  "expected_decision": "REVIEW",
+  "fields": {
+    "surname": "Cəfərova",
+    "given_name": "Nigar",
+    "father_name": "Elnur",
+    "birth_date": "1995-10-05",
+    "sex": "F",
+    "document_number": "AA0440186",
+    "fin": "CNFNPE1",
+    "issue_date": "2026-05-11",
+    "expiry_date": "2036-05-08",
+    "mrz": [
+      "IDAZEAA04401867CNFNPE1<<<<<<<<",
+      "9510054F3605082AZE<<<<<<<<<<<7",
+      "CAFAROVA<<NIGAR<<<<<<<<<<<<<<<"
+    ]
+  }
+}

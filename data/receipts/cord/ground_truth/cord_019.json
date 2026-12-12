@@ -1,0 +1,18 @@
+{
+  "merchant": null,
+  "date": null,
+  "address": null,
+  "total": "176000",
+  "items": [
+    {
+      "name": "AMBUSH DBL CHS",
+      "qty": "4",
+      "price": "60000"
+    },
+    {
+      "name": "AMBUSH CHS BUR",
+      "qty": "10",
+      "price": "100000"
+    }
+  ]
+}

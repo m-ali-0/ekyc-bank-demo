@@ -1,0 +1,21 @@
+{
+  "id": "id_65_underage",
+  "scenario": "underage",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Hüseynov",
+    "given_name": "Fərid",
+    "father_name": "Famil",
+    "birth_date": "2010-10-11",
+    "sex": "M",
+    "document_number": "AA5954291",
+    "fin": "VZU3QDK",
+    "issue_date": "2024-10-02",
+    "expiry_date": "2034-09-30",
+    "mrz": [
+      "IDAZEAA59542919VZU3QDK<<<<<<<<",
+      "1010112M3409305AZE<<<<<<<<<<<6",
+      "HUSEYNOV<<FARID<<<<<<<<<<<<<<<"
+    ]
+  }
+}

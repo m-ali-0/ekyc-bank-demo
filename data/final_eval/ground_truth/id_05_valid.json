@@ -1,0 +1,21 @@
+{
+  "id": "id_05_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Cəfərov",
+    "given_name": "Tural",
+    "father_name": "Mayis",
+    "birth_date": "1959-10-03",
+    "sex": "M",
+    "document_number": "AA2326953",
+    "fin": "9TASMPH",
+    "issue_date": "2020-05-07",
+    "expiry_date": "2030-05-05",
+    "mrz": [
+      "IDAZEAA232695369TASMPH<<<<<<<<",
+      "5910036M3005051AZE<<<<<<<<<<<0",
+      "CAFAROV<<TURAL<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "id_04_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Məmmədov",
+    "given_name": "Rəşad",
+    "father_name": "Zahir",
+    "birth_date": "1974-11-02",
+    "sex": "M",
+    "document_number": "AA1423053",
+    "fin": "E3DGZUC",
+    "issue_date": "2021-04-30",
+    "expiry_date": "2031-04-28",
+    "mrz": [
+      "IDAZEAA14230536E3DGZUC<<<<<<<<",
+      "7411021M3104286AZE<<<<<<<<<<<3",
+      "MAMMADOV<<RASAD<<<<<<<<<<<<<<<"
+    ]
+  }
+}

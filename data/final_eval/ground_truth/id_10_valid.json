@@ -1,0 +1,21 @@
+{
+  "id": "id_10_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Novruzova",
+    "given_name": "Lalə",
+    "father_name": "Araz",
+    "birth_date": "1991-04-01",
+    "sex": "F",
+    "document_number": "AA3386331",
+    "fin": "B0XGU0F",
+    "issue_date": "2024-10-01",
+    "expiry_date": "2034-09-29",
+    "mrz": [
+      "IDAZEAA33863315B0XGU0F<<<<<<<<",
+      "9104015F3409291AZE<<<<<<<<<<<1",
+      "NOVRUZOVA<<LALA<<<<<<<<<<<<<<<"
+    ]
+  }
+}

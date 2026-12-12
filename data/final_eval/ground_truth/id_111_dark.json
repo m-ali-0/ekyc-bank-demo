@@ -1,0 +1,21 @@
+{
+  "id": "id_111_dark",
+  "scenario": "dark",
+  "expected_decision": "REVIEW",
+  "fields": {
+    "surname": "Əliyev",
+    "given_name": "Şahin",
+    "father_name": "Araz",
+    "birth_date": "2005-08-10",
+    "sex": "M",
+    "document_number": "AA7467331",
+    "fin": "MUH72BT",
+    "issue_date": "2021-12-04",
+    "expiry_date": "2031-12-02",
+    "mrz": [
+      "IDAZEAA74673311MUH72BT<<<<<<<<",
+      "0508104M3112021AZE<<<<<<<<<<<4",
+      "ALIYEV<<SAHIN<<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

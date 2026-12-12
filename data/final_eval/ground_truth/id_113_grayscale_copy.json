@@ -1,0 +1,21 @@
+{
+  "id": "id_113_grayscale_copy",
+  "scenario": "grayscale_copy",
+  "expected_decision": "REVIEW",
+  "fields": {
+    "surname": "Həsənov",
+    "given_name": "Elvin",
+    "father_name": "Zahir",
+    "birth_date": "1956-07-12",
+    "sex": "M",
+    "document_number": "AA8585650",
+    "fin": "H2BZ4JC",
+    "issue_date": "2023-11-19",
+    "expiry_date": "2033-11-16",
+    "mrz": [
+      "IDAZEAA85856509H2BZ4JC<<<<<<<<",
+      "5607127M3311167AZE<<<<<<<<<<<8",
+      "HASANOV<<ELVIN<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "id_05_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Əliyev",
+    "given_name": "Şahin",
+    "father_name": "Zamin",
+    "birth_date": "2007-06-06",
+    "sex": "M",
+    "document_number": "AA0825019",
+    "fin": "KK6LRZ4",
+    "issue_date": "2023-10-24",
+    "expiry_date": "2033-10-21",
+    "mrz": [
+      "IDAZEAA08250199KK6LRZ4<<<<<<<<",
+      "0706069M3310218AZE<<<<<<<<<<<7",
+      "ALIYEV<<SAHIN<<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

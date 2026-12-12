@@ -1,0 +1,21 @@
+{
+  "id": "id_01_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Məmmədov",
+    "given_name": "Tural",
+    "father_name": "Nadir",
+    "birth_date": "1986-11-16",
+    "sex": "M",
+    "document_number": "AA5893355",
+    "fin": "B1EWTA4",
+    "issue_date": "2026-05-05",
+    "expiry_date": "2036-05-02",
+    "mrz": [
+      "IDAZEAA58933552B1EWTA4<<<<<<<<",
+      "8611161M3605026AZE<<<<<<<<<<<3",
+      "MAMMADOV<<TURAL<<<<<<<<<<<<<<<"
+    ]
+  }
+}

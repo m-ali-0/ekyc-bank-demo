@@ -1,0 +1,21 @@
+{
+  "id": "id_91_bad_mrz_checksum",
+  "scenario": "bad_mrz_checksum",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Məmmədov",
+    "given_name": "Elvin",
+    "father_name": "Elnur",
+    "birth_date": "1970-10-29",
+    "sex": "M",
+    "document_number": "AA3526184",
+    "fin": "5G0ZSAD",
+    "issue_date": "2020-09-03",
+    "expiry_date": "2030-09-01",
+    "mrz": [
+      "IDAZEAA352618455G0ZSAD<<<<<<<<",
+      "7010292M3009015AZE<<<<<<<<<<<1",
+      "MAMMADOV<<ELVIN<<<<<<<<<<<<<<<"
+    ]
+  }
+}

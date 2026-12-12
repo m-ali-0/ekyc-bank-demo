@@ -1,0 +1,21 @@
+{
+  "id": "id_97_bad_fin_format",
+  "scenario": "bad_fin_format",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Səfərova",
+    "given_name": "Nigar",
+    "father_name": "Rəşad",
+    "birth_date": "1970-03-04",
+    "sex": "F",
+    "document_number": "AA0509982",
+    "fin": "RTKEF-",
+    "issue_date": "2023-12-17",
+    "expiry_date": "2033-12-14",
+    "mrz": [
+      "IDAZEAA05099823RTKEF<<<<<<<<<<",
+      "7003044F3312142AZE<<<<<<<<<<<1",
+      "SAFAROVA<<NIGAR<<<<<<<<<<<<<<<"
+    ]
+  }
+}

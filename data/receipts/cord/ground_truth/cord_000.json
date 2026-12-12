@@ -1,0 +1,13 @@
+{
+  "merchant": null,
+  "date": null,
+  "address": null,
+  "total": "60.000",
+  "items": [
+    {
+      "name": "-TICKET CP",
+      "qty": "2",
+      "price": "60.000"
+    }
+  ]
+}

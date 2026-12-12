@@ -1,0 +1,21 @@
+{
+  "id": "id_42_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Məmmədov",
+    "given_name": "Fərid",
+    "father_name": "Zamin",
+    "birth_date": "1994-09-24",
+    "sex": "M",
+    "document_number": "AA5408503",
+    "fin": "36ALJ17",
+    "issue_date": "2019-01-22",
+    "expiry_date": "2029-01-19",
+    "mrz": [
+      "IDAZEAA5408503936ALJ17<<<<<<<<",
+      "9409248M2901190AZE<<<<<<<<<<<9",
+      "MAMMADOV<<FARID<<<<<<<<<<<<<<<"
+    ]
+  }
+}

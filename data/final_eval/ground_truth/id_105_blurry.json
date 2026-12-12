@@ -1,0 +1,21 @@
+{
+  "id": "id_105_blurry",
+  "scenario": "blurry",
+  "expected_decision": "REVIEW",
+  "fields": {
+    "surname": "Cəfərova",
+    "given_name": "Nigar",
+    "father_name": "Mayis",
+    "birth_date": "1956-10-11",
+    "sex": "F",
+    "document_number": "AA8845940",
+    "fin": "0AYKLR7",
+    "issue_date": "2024-10-30",
+    "expiry_date": "2034-10-28",
+    "mrz": [
+      "IDAZEAA884594060AYKLR7<<<<<<<<",
+      "5610118F3410288AZE<<<<<<<<<<<7",
+      "CAFAROVA<<NIGAR<<<<<<<<<<<<<<<"
+    ]
+  }
+}

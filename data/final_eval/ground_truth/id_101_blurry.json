@@ -1,0 +1,21 @@
+{
+  "id": "id_101_blurry",
+  "scenario": "blurry",
+  "expected_decision": "REVIEW",
+  "fields": {
+    "surname": "Məmmədov",
+    "given_name": "Murad",
+    "father_name": "Elnur",
+    "birth_date": "1968-04-06",
+    "sex": "M",
+    "document_number": "AA5405714",
+    "fin": "ULLYFTN",
+    "issue_date": "2025-06-13",
+    "expiry_date": "2035-06-11",
+    "mrz": [
+      "IDAZEAA54057144ULLYFTN<<<<<<<<",
+      "6804060M3506112AZE<<<<<<<<<<<5",
+      "MAMMADOV<<MURAD<<<<<<<<<<<<<<<"
+    ]
+  }
+}

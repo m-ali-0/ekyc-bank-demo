@@ -1,0 +1,21 @@
+{
+  "id": "id_57_expired",
+  "scenario": "expired",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Həsənov",
+    "given_name": "Orxan",
+    "father_name": "Rəşad",
+    "birth_date": "1959-04-19",
+    "sex": "M",
+    "document_number": "AA8648676",
+    "fin": "7QLXQVN",
+    "issue_date": "2014-12-26",
+    "expiry_date": "2024-12-23",
+    "mrz": [
+      "IDAZEAA864867697QLXQVN<<<<<<<<",
+      "5904192M2412230AZE<<<<<<<<<<<1",
+      "HASANOV<<ORXAN<<<<<<<<<<<<<<<<"
+    ]
+  }
+}

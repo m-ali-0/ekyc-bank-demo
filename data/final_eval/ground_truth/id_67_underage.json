@@ -1,0 +1,21 @@
+{
+  "id": "id_67_underage",
+  "scenario": "underage",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Rəhimova",
+    "given_name": "Aysel",
+    "father_name": "Elnur",
+    "birth_date": "2010-11-14",
+    "sex": "F",
+    "document_number": "AA6816665",
+    "fin": "LFYRWF4",
+    "issue_date": "2020-10-23",
+    "expiry_date": "2030-10-21",
+    "mrz": [
+      "IDAZEAA68166656LFYRWF4<<<<<<<<",
+      "1011142F3010219AZE<<<<<<<<<<<4",
+      "RAHIMOVA<<AYSEL<<<<<<<<<<<<<<<"
+    ]
+  }
+}

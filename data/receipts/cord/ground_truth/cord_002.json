@@ -1,0 +1,13 @@
+{
+  "merchant": null,
+  "date": null,
+  "address": null,
+  "total": "28,000",
+  "items": [
+    {
+      "name": "JASMINE MT ( L )",
+      "qty": "1",
+      "price": "24,000"
+    }
+  ]
+}

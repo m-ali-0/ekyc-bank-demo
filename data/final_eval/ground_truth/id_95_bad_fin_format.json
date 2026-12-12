@@ -1,0 +1,21 @@
+{
+  "id": "id_95_bad_fin_format",
+  "scenario": "bad_fin_format",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Rəhimova",
+    "given_name": "Fidan",
+    "father_name": "Faiq",
+    "birth_date": "1957-08-04",
+    "sex": "F",
+    "document_number": "AA2166564",
+    "fin": "HJWXS-",
+    "issue_date": "2019-09-12",
+    "expiry_date": "2029-09-09",
+    "mrz": [
+      "IDAZEAA21665640HJWXS<<<<<<<<<<",
+      "5708046F2909093AZE<<<<<<<<<<<7",
+      "RAHIMOVA<<FIDAN<<<<<<<<<<<<<<<"
+    ]
+  }
+}

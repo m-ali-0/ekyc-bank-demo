@@ -1,0 +1,21 @@
+{
+  "id": "id_16_valid",
+  "scenario": "valid",
+  "expected_decision": "APPROVED",
+  "fields": {
+    "surname": "Cəfərova",
+    "given_name": "Nərmin",
+    "father_name": "Mayis",
+    "birth_date": "1995-03-19",
+    "sex": "F",
+    "document_number": "AA8034357",
+    "fin": "CB37F1W",
+    "issue_date": "2022-01-21",
+    "expiry_date": "2032-01-19",
+    "mrz": [
+      "IDAZEAA80343574CB37F1W<<<<<<<<",
+      "9503191F3201196AZE<<<<<<<<<<<5",
+      "CAFAROVA<<NARMIN<<<<<<<<<<<<<<"
+    ]
+  }
+}

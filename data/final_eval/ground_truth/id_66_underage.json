@@ -1,0 +1,21 @@
+{
+  "id": "id_66_underage",
+  "scenario": "underage",
+  "expected_decision": "REJECTED",
+  "fields": {
+    "surname": "Cəfərov",
+    "given_name": "Kənan",
+    "father_name": "Elnur",
+    "birth_date": "2009-06-09",
+    "sex": "M",
+    "document_number": "AA5220896",
+    "fin": "ZMW778G",
+    "issue_date": "2019-06-02",
+    "expiry_date": "2029-05-30",
+    "mrz": [
+      "IDAZEAA52208964ZMW778G<<<<<<<<",
+      "0906098M2905305AZE<<<<<<<<<<<5",
+      "CAFAROV<<KANAN<<<<<<<<<<<<<<<<"
+    ]
+  }
+}
